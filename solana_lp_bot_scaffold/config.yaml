@@ -1,0 +1,9 @@
+# Strategy config for SOL/USDC on Solana (Pancake v3-like CLMM)
+pair: "SOL/USDC"
+lower_price: 191.4045
+upper_price: 195.5307
+harvest_usd_threshold: 10.0      # USD相当の未収益がこの額を超えたらHarvest
+rebalance_trigger_pct: 3.0       # 中心から±3%で再設置（ダミー呼び出し）
+slippage_bps: 20                 # 0.20% スリッページ許容
+dry_run: true
+poll_sec: 20
